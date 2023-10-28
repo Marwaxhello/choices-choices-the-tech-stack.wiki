@@ -1,6 +1,6 @@
-## Vue
+## Vue 🛠️
 
-#### Wat is Vue?
+#### What is Vue?
 
 Vue is an populair Front-end JavaScript/TypeScript framework. Its used to create dynamic & data-driven websites (SPA's). It can also be used to create stand-alone widgests for example a search bar or a contact form or any other kind of interactive component that you might find on a website.
 
