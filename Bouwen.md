@@ -11,3 +11,8 @@ Als eerste ben ik naar de [Vue](https://vuejs.org/guide/quick-start.html#creatin
 Daarna ben ik begonnen met de stappen te volgen in mijn terminal om Vue te installeren.
 
 <img width="500" alt="Screenshot 2023-10-30 at 09 12 31" src="https://github.com/Marwaxhello/choices-choices-the-tech-stack/assets/112861555/4864fc07-0ce2-43b9-95ba-d169b4d52f0a">
+
+En nadat ik dit in mijn terminal had ingevoerd, was mijn installatie succesvol en was Vue geïnstalleerd.
+
+<img width="500" alt="Screenshot 2023-10-30 at 09 19 42" src="https://github.com/Marwaxhello/choices-choices-the-tech-stack/assets/112861555/d9971132-bf69-440b-818a-3fa31e8ad419">
+
