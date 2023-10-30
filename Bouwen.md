@@ -29,3 +29,11 @@ Als eerst ben ik naar [datocms.com](https://www.datocms.com/docs/vue) gegaan en 
 You can see we're using an [environment variable starting with VITE_](https://vitejs.dev/guide/env-and-mode.html), so that it will be statically embedded into the client bundle. [Vite](https://vitejs.dev/) is a build tool for Vue: the one we used just a moment ago to scaffold the app with create-vue. To avoid exposing secrets in the client bundle, only variables prefixed with VITE_ are available on the frontend.
 
 To create the API token for a DatoCMS project, go in the "Settings > API Tokens" section, making sure you only give it permissions to access the (read-only) Content Delivery API.
+
+<img width="700" alt="Screenshot 2023-10-30 at 16 56 30" src="https://github.com/Marwaxhello/choices-choices-the-tech-stack/assets/112861555/387b83ed-494f-4c7d-aabe-cb8b2f55ba7d">
+
+<img width="700" alt="Screenshot 2023-10-30 at 16 58 05" src="https://github.com/Marwaxhello/choices-choices-the-tech-stack/assets/112861555/e725cd5f-6221-4e02-8091-5d09fd42e2a5">
+
+<img width="700" alt="Screenshot 2023-10-30 at 16 57 19" src="https://github.com/Marwaxhello/choices-choices-the-tech-stack/assets/112861555/d9726f9c-60c4-49ea-9282-50193bd499b7">
+
+
