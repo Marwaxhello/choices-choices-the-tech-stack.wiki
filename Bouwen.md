@@ -4,6 +4,8 @@ Ik begon met het onderzoeken van frameworks en headless-cms door het zoeken in J
 
 ## Quick Start: Instalatie
 
+#### Vue3
+
 Als eerste ben ik naar de [Vue](https://vuejs.org/guide/quick-start.html#creating-a-vue-application) website gegaan om wat te lezen over Vue.
 
 <img width="500" alt="Screenshot 2023-10-30 at 09 12 13" src="https://github.com/Marwaxhello/choices-choices-the-tech-stack/assets/112861555/fc7650ce-86c4-4a6e-8d87-25856ed5a8b8">
@@ -16,3 +18,14 @@ En nadat ik dit in mijn terminal had ingevoerd, was mijn installatie succesvol e
 
 <img width="500" alt="Screenshot 2023-10-30 at 09 19 42" src="https://github.com/Marwaxhello/choices-choices-the-tech-stack/assets/112861555/d9971132-bf69-440b-818a-3fa31e8ad419">
 
+Na dat ik Vue heb geinstaleerd heb ik alles uit de map vue-project gehaald en dat map verwijderd. En toen ben ik gaan kijken waar ik in moet gaan werken en waar alles ligt, eingelijk beetje de code analyseren en begrijpen wat er allemaal gebeurd. Daarna ben ik gaan startern met het installeren van mijn headles-cms Dato.
+
+#### Dato
+
+Als eerst ben ik naar [datocms.com](https://www.datocms.com/docs/vue) gegaan en daar begon ik de stappen te volgen om mijn headles-cms te gaan installeren (Voor dat heb ik een free accout aangemaak bij dato).
+
+<img width="500" alt="Screenshot 2023-10-30 at 16 52 05" src="https://github.com/Marwaxhello/choices-choices-the-tech-stack/assets/112861555/892d2a97-530f-4346-a4ed-5874c8683592">
+
+You can see we're using an [environment variable starting with VITE_](https://vitejs.dev/guide/env-and-mode.html), so that it will be statically embedded into the client bundle. [Vite](https://vitejs.dev/) is a build tool for Vue: the one we used just a moment ago to scaffold the app with create-vue. To avoid exposing secrets in the client bundle, only variables prefixed with VITE_ are available on the frontend.
+
+To create the API token for a DatoCMS project, go in the "Settings > API Tokens" section, making sure you only give it permissions to access the (read-only) Content Delivery API.
