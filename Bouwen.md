@@ -42,6 +42,6 @@ Hier heb ik een artikel aangemaakt in mijn "Content Delivery API Playground" en 
 
 <img width="700" alt="Screenshot 2023-10-30 at 16 57 19" src="https://github.com/Marwaxhello/choices-choices-the-tech-stack/assets/112861555/d9726f9c-60c4-49ea-9282-50193bd499b7">
 
-Hier 
+Hier Heb ik mijn data gefetched uit Dato.
 
 <img width="500" alt="Screenshot 2023-10-31 at 10 26 23" src="https://github.com/Marwaxhello/choices-choices-the-tech-stack/assets/112861555/d8a84f79-c5be-4eb1-8865-bc010bc79d07">
