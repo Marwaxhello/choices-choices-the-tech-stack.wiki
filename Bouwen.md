@@ -38,7 +38,8 @@ Hier laat ik zien waar ik mijn token heb opgehaald in mijn headless-cms Dato.
 
 <img width="700" alt="Screenshot 2023-10-30 at 16 58 05" src="https://github.com/Marwaxhello/choices-choices-the-tech-stack/assets/112861555/e725cd5f-6221-4e02-8091-5d09fd42e2a5">
 
-Hier heb ik een artikel aangemaakt in mijn "Content Delivery API Playground" en een query gekozen (allarticles, title).
+#### Hulp
+Hier had tolga mij geholpen met het maken van een artikel in mijn "Content Delivery API Playground" en een query gekozen (allarticles, title).
 
 <img width="700" alt="Screenshot 2023-10-30 at 16 57 19" src="https://github.com/Marwaxhello/choices-choices-the-tech-stack/assets/112861555/d9726f9c-60c4-49ea-9282-50193bd499b7">
 
