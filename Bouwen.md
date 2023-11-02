@@ -36,7 +36,7 @@ Hier kun je mijn code zien en kun je zien dat ik dat stuk code in mijn "datocms.
 
 Hier laat ik zien waar ik mijn token heb opgehaald in mijn headless-cms Dato.
 
-<img width="700" alt="Screenshot 2023-10-30 at 16 58 05" src="https://github.com/Marwaxhello/choices-choices-the-tech-stack/assets/112861555/e725cd5f-6221-4e02-8091-5d09fd42e2a5">
+
 
 #### Hulp
 Hier had tolga mij geholpen met het maken van een artikel in mijn "Content Delivery API Playground" en een query gekozen (allarticles, title). Dit heb ik later ook aan Sander verteld.
