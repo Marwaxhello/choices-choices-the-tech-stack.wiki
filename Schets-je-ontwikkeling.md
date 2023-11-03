@@ -6,4 +6,23 @@ Je kijkt naar de toekomst: naar de stage en daarna. Je reflecteert op de afgelop
 ## Analyseren
 
 ### Spinnenwebdiagram
-Hier heb ik een spinnenwebdiagram gemaakt om
+
+Hoe heb ik de afgelopen tijd gewerkt aan de verschillende gedragscriteria? Ik heb het spinnenwebdiagram getekend, portflow erbij gepakt en mezelf gescoord. Hierbij heb ik gekeken naar wat al heel goed gaat en waar ik de komende periode hard aan moet werken.
+
+<img width="500" alt="Screenshot 2023-11-03 at 01 19 21" src="https://github.com/Marwaxhello/choices-choices-the-tech-stack/assets/112861555/11d91269-a753-4a8d-a9ee-563253e4ce5e">
+
+### Waar zie ik mezelf over een jaar?
+
+Ik zie mezelf volgend jaar als Junior Front-End developer bij een bedrijf werken, of als zelfstandige (zzp'er) vanuit huis. Ik voorzie dat ik 40 uur per week zal werken en een stabiel inkomen zal hebben. Bovendien ben ik van plan om een aantal cursussen te volgen in mijn vakgebied.
+
+<img width="500" alt="Screenshot 2023-11-03 at 01 21 36" src="https://github.com/Marwaxhello/choices-choices-the-tech-stack/assets/112861555/67b9a44e-f75e-4f8f-bdf5-d56b9f1c6d68">
+
+### Tijdlijn
+
+Denk na over hoe je die gewenste situatie kan bereiken. Teken een tijdlijn waarop je de belangrijkste mijlpalen (stage, vrije ruimte, afstuderen) neerzet zoals in het voorbeeld.
+
+<img width="500" alt="Screenshot 2023-11-03 at 01 28 10" src="https://github.com/Marwaxhello/choices-choices-the-tech-stack/assets/112861555/4e9cf008-1316-414b-9f61-b252aaf98c93">
+
+### Bespreking
+
+Ik heb samen met Tolga...
