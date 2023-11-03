@@ -25,7 +25,10 @@ Denk na over hoe je die gewenste situatie kan bereiken. Teken een tijdlijn waaro
 
 ### Bespreking
 
-Ik heb samen met Tolga...
+Ik heb samen met Tolga een gesprek gehouden. En we hebben elkaar feedback gegeven op basis van onze tijdlijn, tools en vaardigheden.
+
+<img width="391" alt="Screenshot 2023-11-03 at 10 57 10" src="https://github.com/Marwaxhello/choices-choices-the-tech-stack/assets/112861555/92bcf819-f0b2-4b09-8ab8-f04c929103e1">
+
 
 
 ## Ontwerpen
