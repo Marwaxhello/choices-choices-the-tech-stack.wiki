@@ -26,3 +26,12 @@ Denk na over hoe je die gewenste situatie kan bereiken. Teken een tijdlijn waaro
 ### Bespreking
 
 Ik heb samen met Tolga...
+
+
+## Ontwerpen
+
+### Metafoor
+Springen uit een vliegtuig met allerlei obstakels om uiteindelijk veilig te landen in mijn eigen bedrijf als metafoor.
+
+<img width="500" alt="Screenshot 2023-11-03 at 01 32 13" src="https://github.com/Marwaxhello/choices-choices-the-tech-stack/assets/112861555/7224c5df-e19e-4bcb-85a8-61f1eafa47bc">
+
