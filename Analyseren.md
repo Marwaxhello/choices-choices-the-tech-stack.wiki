@@ -12,4 +12,6 @@ Je kiest een semi-willekeurige stack op jamstack.org, door een Headless CMS en e
 
 #### Jamstack
 
-In overleg met mijn team heb ik voor de volgende stack gekozen: Vue.js + Dato, Als framework Vue3 en als CMS Dato. Na mijn keuze ben ik begonnen met het lezen van de Nuxt.js manual, na het lezen van de manual zal ik beginnen met een starter project.
+In overleg met mijn team heb ik voor de volgende stack gekozen: Vue.js + Strapi, Als framework Vue3 en als CMS Strapi. Na mijn keuze ben ik begonnen met het lezen van de Vue.js manual, na het lezen van de manual zal ik beginnen met een starter project.
+
+Het fetchen van data uit strapi was mij niet gelukt en toen ben ik Dato gaan proberen.
