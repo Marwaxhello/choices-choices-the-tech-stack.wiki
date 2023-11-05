@@ -27,9 +27,27 @@ Denk na over hoe je die gewenste situatie kan bereiken. Teken een tijdlijn waaro
 
 Ik heb samen met Tolga een gesprek gehouden. En we hebben elkaar feedback gegeven op basis van onze tijdlijn, tools en vaardigheden.
 
+Mijn doelen voor dit jaar waren dus om mijn vaardigheden in Vue en Dato te verbeteren (technisch gezien), beter kunnen plannen, altijd aanwezig proberen te zijn, en professioneel kunnen documenteren.
+
+Voor hem was het doel om minder perfectionistisch te zijn en zich te verbeteren in Nuxt en Dato.
+
+Daarna hebben we elkaar tips gegeven hoe wij denken dat we dit beter kunnen dpoen:
+
+Marwa: 
+
+* Probeer zo veel mogelijk op school jouw opdrachten te maken. 
+* Maak een website voor jou stage met Vue en Dato.
+* Experimenteer meer zelf als het gaat om Vue en Dato; Practice makes perfect.
+* Probeer alles te zien alsof je bij een bedrijf bent en bedenk hoe je met hen omgaat.
+
+Tolga:
+* Maak jouw portfolio die je toch wou maken voor jouw stagebedrijf met Vue en Dato.
+* Probeer niet te veel druk op jezelf te leggen en neem het rustig aan, niemand haast je.
+
+
 <img width="391" alt="Screenshot 2023-11-03 at 10 57 10" src="https://github.com/Marwaxhello/choices-choices-the-tech-stack/assets/112861555/92bcf819-f0b2-4b09-8ab8-f04c929103e1">
 
-Verder hebben we gesproken over waar we moeite mee hebben, in mijn geval met JavaScript.
+
 
 ## Ontwerpen
 
